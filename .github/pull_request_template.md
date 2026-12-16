@@ -1,5 +1,12 @@
 ## Descrição
-<!-- O que muda e por quê. Se houver issue relacionada, use: Closes #123 -->
+
+**O que mudou:**
+> _Escreva aqui_
+
+**Por que mudou:**
+> _Escreva aqui_
+
+**Issue relacionada:** Closes #
 
 ## Tipo de mudança
 - [ ] Correção de bug
