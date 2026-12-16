@@ -1,7 +1,7 @@
 ## Descrição
 
 **O que mudou:**
-> _Escreva aqui_
+> <!-- commits -->
 
 **Por que mudou:**
 > _Escreva aqui_
